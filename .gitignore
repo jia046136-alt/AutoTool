@@ -1,0 +1,22 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# VS Code 配置 (个人设置不需要上传)
+.vscode/
+
+# 虚拟环境
+venv/
+env/
+
+# 打包生成的文件夹 (不要把几百MB的exe传上去)
+build/
+dist/
+*.spec
+
+# 你的个人脚本数据 (保护隐私)
+macros.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
